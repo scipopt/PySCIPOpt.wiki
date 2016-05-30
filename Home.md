@@ -1,6 +1,6 @@
 # Roadmap
 
-1. Things to so before ICMS
+1. Things to do before ICMS
   * clean up / coding style
   * supported plug-ins: conshdlr, heur, pricer, branch
   * LICENSE
