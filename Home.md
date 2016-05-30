@@ -7,6 +7,7 @@
   * only one package, always including Ipopt
 
 2. After ICMS, aka long term goals
+  * more support for nonlinear expressions
   * more plug-ins: presolver, sepa, propagator
   * implement trans of Model
 
