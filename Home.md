@@ -2,7 +2,7 @@
 
 1. Things to do before ICMS
   * clean up / coding style
-  * supported plug-ins: conshdlr, heur, pricer, branch
+  * supported plug-ins: [conshdlr](The code in the `.pxi` should be checked and (automatically) tested with an example. The example can also serve as documentation.), heur, pricer, branch
   * [LICENSE](https://github.com/SCIP-Interfaces/PySCIPOpt/issues/4)
   * [only one package, always including Ipopt](https://github.com/SCIP-Interfaces/PySCIPOpt/issues/5)
 
