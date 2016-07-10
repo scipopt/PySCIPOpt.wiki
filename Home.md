@@ -1,7 +1,7 @@
 # Known issues
 
 1. segmentation fault in conda environment
-  * caused by buggy readline lib in conda: 
+  * caused by [buggy readline lib in conda](https://github.com/ContinuumIO/anaconda-issues/issues/455): 
 
     Fix: `conda remove readline`
 
