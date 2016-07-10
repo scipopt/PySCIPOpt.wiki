@@ -9,7 +9,6 @@
 
 1. short term
   * [LICENSE](https://github.com/SCIP-Interfaces/PySCIPOpt/issues/4)
-  * [only one package, always including Ipopt](https://github.com/SCIP-Interfaces/PySCIPOpt/issues/5)
 
 2. long term
   * more support for nonlinear expressions
