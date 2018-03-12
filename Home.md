@@ -11,9 +11,9 @@
 # Roadmap
 
 1. mid term
-  * ~~more support for nonlinear expressions~~
-  * more plug-ins: presolver, sepa, propagator
-  * implement trans of Model
+   * ~~more support for nonlinear expressions~~
+   * more plug-ins: presolver, sepa, propagator
+   * implement trans of Model
 
 2. long term
-  * support copy of Python plug-ins
+   * support copy of Python plug-ins
