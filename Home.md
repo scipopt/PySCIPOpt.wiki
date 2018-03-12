@@ -1,10 +1,10 @@
 # Known issues
 
 1. segmentation fault in conda environment
-  * caused by [buggy readline lib in conda](https://github.com/ContinuumIO/anaconda-issues/issues/455): 
+    * caused by [buggy readline lib in conda](https://github.com/ContinuumIO/anaconda-issues/issues/455): 
 
-    - Fix 1: `conda remove readline`
-    - Fix 2: `use SCIP library that was built without readline`
+      - Fix 1: `conda remove readline`
+      - Fix 2: `use SCIP library that was built without readline`
 
 
 
